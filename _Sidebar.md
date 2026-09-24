@@ -4,6 +4,7 @@
 - [Install Agent A + Agent B](Installation)
 - [Configuration](Configuration)
 - [How the team works](Architecture)
+- [Why human-in-the-loop](Why-Human-In-The-Loop)
 - [Security Model](Security-Model)
 - [Operator Workflows](Operator-Workflows)
 - [Troubleshooting](Troubleshooting)
