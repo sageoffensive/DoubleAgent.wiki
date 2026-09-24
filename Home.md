@@ -1,19 +1,36 @@
-# DoubleAgent
+# DoubleAgent wiki
+
+DoubleAgent gives a human security tester two coordinated agents:
 
 **Agent A (Burp extension) → human hacker → Agent B (AI teammate)**
 
-DoubleAgent is a two-part toolkit for authorized web security testing.
-
-- **Agent A** lives in Burp Suite. It sees proxy traffic, enforces scope, sends requests, and owns findings and evidence.
-- **The hacker** sets scope, gives the objective, reviews evidence, answers questions, and approves sensitive actions.
-- **Agent B** runs in a browser or macOS app. It plans with your chosen model and uses controlled tools exposed by Agent A.
-
 ![Agent A passes Burp evidence through the human hacker to Agent B](https://raw.githubusercontent.com/sageoffensive/DoubleAgent/main/docs/images/doubleagent-hero.png)
 
-## Start here
+## The three roles
 
-1. [Install Agent A and Agent B](Installation)
-2. [Add a model connection](Configuration)
-3. [Run your first authorized workflow](Operator-Workflows)
+### Agent A: the Burp extension
+
+Agent A lives inside Burp Suite. It sees proxy traffic, enforces scope, sends requests, and owns findings and evidence. This is the part that touches the authorized target.
+
+### The hacker: the decision-maker
+
+You set the scope, give the objective, review evidence, answer questions, and approve sensitive actions. Neither agent replaces human judgment.
+
+### Agent B: the teammate
+
+Agent B is the web or macOS interface connected to your chosen model. It plans, reasons, and uses controlled tools exposed by Agent A. It does not receive a separate route around Burp.
+
+## Get running
+
+1. [Install Agent A in Burp and start Agent B](Installation).
+2. [Add a model connection](Configuration).
+3. [Run your first authorized workflow](Operator-Workflows).
+
+## Learn more
+
+- [Architecture](Architecture)
+- [Security Model](Security-Model)
+- [Troubleshooting](Troubleshooting)
+- [Contributing](Contributing)
 
 > Use DoubleAgent only on systems you own or are explicitly authorized to test.
