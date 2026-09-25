@@ -1,14 +1,15 @@
 **DoubleAgent**
 
-- [Home](Home)
-- [Install Agent A + Agent B](Installation)
-- [Configuration](Configuration)
-- [How the team works](Architecture)
-- [Why human-in-the-loop](Why-Human-In-The-Loop)
-- [Security Model](Security-Model)
-- [Operator Workflows](Operator-Workflows)
-- [Troubleshooting](Troubleshooting)
-- [Contributing](Contributing)
+- [Home](Home.md)
+- [Install Agent A + Agent B](Installation.md)
+- [Configuration](Configuration.md)
+- [How the team works](Architecture.md)
+- [PortSwigger MCP](PortSwigger-MCP.md)
+- [Why human-in-the-loop](Why-Human-In-The-Loop.md)
+- [Security Model](Security-Model.md)
+- [Operator Workflows](Operator-Workflows.md)
+- [Troubleshooting](Troubleshooting.md)
+- [Contributing](Contributing.md)
 
 ---
 
